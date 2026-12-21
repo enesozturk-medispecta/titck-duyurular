@@ -4,7 +4,7 @@
     <title>TİTCK Duyurular (otomatik)</title>
     <link>https://titck.gov.tr/duyuru?page=1</link>
     <description>T.C. Türkiye İlaç ve Tıbbi Cihaz Kurumu duyuruları (otomatik oluşturulmuş RSS)</description>
-    <lastBuildDate>Sun, 20 Dec 2026 23:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:43:02 +0000</lastBuildDate>
     <item>
       <title>Başvuru Sahibi Firmaların Dikkatine</title>
       <link>https://titck.gov.tr/duyuru/basvuru-sahibi-firmalarin-dikkatine-1</link>
@@ -464,10 +464,9 @@
 &lt;/div&gt;</description>
     </item>
     <item>
-      <title>Kenevirden Elde Edilen Sağlık ve Destek Ürünlerinin Ruhsatlandırılmasına İlişkin Başvuru Formu’nun Yayımlanmasına Dair Duyuru</title>
-      <link>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunlerinin-ruhsatlandirilmasina-iliskin-basvuru-formunun-yayimlanmasina-dair-duyuru</link>
-      <guid>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunlerinin-ruhsatlandirilmasina-iliskin-basvuru-formunun-yayimlanmasina-dair-duyuru</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 -0000</pubDate>
+      <title>İLAÇ FİRMALARININ DİKKATİNE</title>
+      <link>https://titck.gov.tr/duyuru/ilac-firmalarinin-dikkatine-5</link>
+      <guid>https://titck.gov.tr/duyuru/ilac-firmalarinin-dikkatine-5</guid>
       <description>&lt;div class=&quot;v2-content-section&quot;&gt;
 &lt;div class=&quot;container&quot; style=&quot;max-width: 1340px;&quot;&gt;
 &lt;div class=&quot;row g-4&quot;&gt;
@@ -525,16 +524,16 @@
 &lt;div class=&quot;v2-detail-card&quot; id=&quot;v2DetailCard&quot;&gt;
 &lt;!-- Detay Başlığı &amp; Altında Tarih/Birim/Okuma Süresi/Yazı Boyutu --&gt;
 &lt;div class=&quot;v2-detail-header&quot;&gt;
-&lt;h1 class=&quot;detail-title&quot;&gt;Kenevirden Elde Edilen Sağlık ve Destek Ürünlerinin Ruhsatlandırılmasına İlişkin Başvuru Formu’nun Yayımlanmasına Dair Duyuru&lt;/h1&gt;
+&lt;h1 class=&quot;detail-title&quot;&gt;İLAÇ FİRMALARININ DİKKATİNE&lt;/h1&gt;
 &lt;div class=&quot;d-flex align-items-center justify-content-between flex-wrap gap-2 pt-1&quot;&gt;
 &lt;div class=&quot;detail-meta d-flex align-items-center flex-wrap gap-2 mb-0&quot;&gt;
 &lt;span class=&quot;meta-pill&quot;&gt;
 &lt;i class=&quot;far fa-calendar-alt me-1 text-danger&quot;&gt;&lt;/i&gt;
-                                            11.12.2026
+                                            14.12.2026
                                         &lt;/span&gt;
 &lt;span class=&quot;meta-pill unit-pill&quot;&gt;
 &lt;i class=&quot;fas fa-building me-1&quot;&gt;&lt;/i&gt;
-                                            Bitkisel ve Destek Ürünler Dairesi Başkanlığı
+                                            İlaç Ruhsatlandırma Daire Başkanlığı
                                         &lt;/span&gt;
 &lt;span class=&quot;meta-pill reading-time-pill&quot; title=&quot;Tahmini Okuma Süresi&quot;&gt;
 &lt;i class=&quot;far fa-clock me-1&quot;&gt;&lt;/i&gt; ~1 dk okuma süresi
@@ -551,80 +550,11 @@
 &lt;/div&gt;
 &lt;!-- Duyuru İçeriği --&gt;
 &lt;div class=&quot;v2-detail-body&quot;&gt;
-&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun’un 23 üncü maddesi kapsamında Bitkisel ve Destek Ürünler Dairesi Başkanlığınca hazırlanan “Kenevirden Elde Edilen Ürünlere Dair Yönetmelik”  31.01.2026 tarihinde yürürlüğe girmiştir.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Söz konusu yönetmeliğe istinaden;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;“Kenevirden Elde Edilen Sağlık ve Destek Ürünlerinin Ruhsatlandırılmasına İlişkin Başvuru Formu” yayımlanmıştır.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Doküman Yönetim Sistemi (DYS) üzerinden İlaç Ruhsatlandırma Dairesi Başkanlığı’na iletilen başvuruların takibinin daha hızlı ve verimli yapılabilmesi amacıyla, başvuru sırasında doldurulan &quot;Konu&quot; alanının standart bir formatta yazılması kararlaştırılmıştır.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Bu kapsamda, DYS üzerinden gerçekleştirilecek tüm başvurularda konu alanının aşağıda belirtilen şablona uygun olarak düzenlenmesi gerekmektedir:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; &lt;/span&gt;Takip numarası - Ürün adı - Başvuru doküman tipi (varyasyonsa tipiyle birlikte) - Başvuru konusu&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Başvuru konusu kısmı; cevap evrakı ise “Cevap”; taahhüt ise “ Taahhüt” olarak yazılmalıdır.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; &lt;/span&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;!-- Resim Galerisi (SimpleLightbox Slayt Destekli) --&gt;
 &lt;!-- Ek Dokümanlar Tablosu --&gt;
-&lt;div class=&quot;v2-attachments mt-4&quot;&gt;
-&lt;h2&gt;Ek Dokümanlar&lt;/h2&gt;
-&lt;div class=&quot;v2-attachments-wrapper mt-3 mb-4&quot;&gt;
-
-&lt;!-- Desktop Table --&gt;
-&lt;div class=&quot;table-responsive rounded-3 border shadow-sm v2-doc-table-desktop&quot; style=&quot;border-color: #e2e8f0 !important; background: #ffffff;&quot;&gt;
-&lt;table class=&quot;table align-middle m-0&quot; style=&quot;background: #ffffff;&quot;&gt;
-&lt;thead style=&quot;background: #0f2c59; color: #ffffff;&quot;&gt;
-&lt;tr&gt;
-&lt;th class=&quot;py-3 px-4 fw-semibold fs-14&quot; scope=&quot;col&quot; style=&quot;color: #ffffff; border: none;&quot;&gt;Doküman Adı &amp; Türü&lt;/th&gt;
-&lt;th class=&quot;py-3 px-3 text-center fw-semibold fs-14&quot; scope=&quot;col&quot; style=&quot;width: 140px; color: #ffffff; border: none;&quot;&gt;Yükleme Tarihi&lt;/th&gt;
-&lt;th class=&quot;py-3 px-4 text-end fw-semibold fs-14&quot; scope=&quot;col&quot; style=&quot;width: 170px; color: #ffffff; border: none;&quot;&gt;İndir&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr style=&quot;border-bottom: 1px solid #f1f5f9;&quot;&gt;
-&lt;td class=&quot;py-3 px-4&quot;&gt;
-&lt;div class=&quot;d-flex align-items-center gap-3&quot;&gt;
-&lt;i class=&quot;fas fa-file-pdf fs-3 flex-shrink-0&quot; style=&quot;color: #dc2626;&quot;&gt;&lt;/i&gt;
-&lt;div&gt;
-&lt;span class=&quot;fw-semibold text-dark d-block fs-14 mb-1&quot;&gt;
-                                        BDU-KLVZ-07_Ek-1 KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİNİN RUHSATLANDIRILMASINA İLİŞKİN BAŞVURU FORMU.pdf
-                                    &lt;/span&gt;
-&lt;span class=&quot;doc-badge-pill&quot; style=&quot;background: #fee2e2; color: #991b1b;&quot;&gt;
-                                        PDF
-                                    &lt;/span&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/td&gt;
-&lt;td class=&quot;py-3 px-3 text-center text-muted fs-13&quot;&gt;
-&lt;i class=&quot;far fa-calendar-alt me-1 text-secondary opacity-75&quot;&gt;&lt;/i&gt; 11.12.2026
-                                                    &lt;/td&gt;
-&lt;td class=&quot;py-3 px-4 text-end&quot;&gt;
-&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ07Ek1KENEVRDENELDEEDLENSALIKVEDESTEKRNLERNNRUHSATLANDIRILMASINALKNBAVURUFORMU_84f239b2-f710-4361-b34b-c2aefa1c8bac.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;BDU-KLVZ-07_Ek-1 KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİNİN RUHSATLANDIRILMASINA İLİŞKİN BAŞVURU FORMU.pdf - Dokümanı Aç / İndir&quot;&gt;
-&lt;i class=&quot;fas fa-download&quot;&gt;&lt;/i&gt;
-&lt;span&gt;İNDİR (PDF)&lt;/span&gt;
-&lt;/a&gt;
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;/div&gt;
-&lt;!-- Mobile Responsive Cards --&gt;
-&lt;div class=&quot;v2-doc-mobile-list&quot;&gt;
-&lt;div class=&quot;v2-doc-card-mobile&quot; style=&quot;border-left: 4px solid #dc2626 !important;&quot;&gt;
-&lt;div class=&quot;doc-title-row&quot;&gt;
-&lt;i class=&quot;fas fa-file-pdf fs-3 mt-1 flex-shrink-0&quot; style=&quot;color: #dc2626;&quot;&gt;&lt;/i&gt;
-&lt;div&gt;
-&lt;div class=&quot;doc-title-text mb-1&quot;&gt;
-                            BDU-KLVZ-07_Ek-1 KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİNİN RUHSATLANDIRILMASINA İLİŞKİN BAŞVURU FORMU.pdf
-                        &lt;/div&gt;
-&lt;span class=&quot;doc-badge-pill&quot; style=&quot;background: #fee2e2; color: #991b1b;&quot;&gt;
-                            PDF
-                        &lt;/span&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class=&quot;doc-footer-row&quot;&gt;
-&lt;div class=&quot;doc-date&quot;&gt;
-&lt;i class=&quot;far fa-calendar-alt me-1 text-secondary opacity-75&quot;&gt;&lt;/i&gt;
-                                                    11.12.2026
-                                            &lt;/div&gt;
-&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ07Ek1KENEVRDENELDEEDLENSALIKVEDESTEKRNLERNNRUHSATLANDIRILMASINALKNBAVURUFORMU_84f239b2-f710-4361-b34b-c2aefa1c8bac.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;İndir&quot;&gt;
-&lt;i class=&quot;fas fa-download&quot;&gt;&lt;/i&gt;
-&lt;span&gt;İNDİR (PDF)&lt;/span&gt;
-&lt;/a&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt; &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -798,9 +728,9 @@
 &lt;/div&gt;</description>
     </item>
     <item>
-      <title>Kenevirden Elde Edilen Sağlık ve Destek Ürünleri Kullanım Kılavuzu’nun Yayımlanmasına Dair Duyuru</title>
-      <link>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-kullanim-kilavuzunun-yayimlanmasina-dair-duyuru</link>
-      <guid>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-kullanim-kilavuzunun-yayimlanmasina-dair-duyuru</guid>
+      <title>Kenevirden Elde Edilen Sağlık ve Destek Ürünleri için Ruhsat Başvurusu Kılavuzu’nun Yayımlanmasına Dair Duyuru</title>
+      <link>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-icin-ruhsat-basvurusu-kilavuzunun-yayimlanmasina-dair-duyuru</link>
+      <guid>https://titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-icin-ruhsat-basvurusu-kilavuzunun-yayimlanmasina-dair-duyuru</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 -0000</pubDate>
       <description>&lt;div class=&quot;v2-content-section&quot;&gt;
 &lt;div class=&quot;container&quot; style=&quot;max-width: 1340px;&quot;&gt;
@@ -859,7 +789,7 @@
 &lt;div class=&quot;v2-detail-card&quot; id=&quot;v2DetailCard&quot;&gt;
 &lt;!-- Detay Başlığı &amp; Altında Tarih/Birim/Okuma Süresi/Yazı Boyutu --&gt;
 &lt;div class=&quot;v2-detail-header&quot;&gt;
-&lt;h1 class=&quot;detail-title&quot;&gt;Kenevirden Elde Edilen Sağlık ve Destek Ürünleri Kullanım Kılavuzu’nun Yayımlanmasına Dair Duyuru&lt;/h1&gt;
+&lt;h1 class=&quot;detail-title&quot;&gt;Kenevirden Elde Edilen Sağlık ve Destek Ürünleri için Ruhsat Başvurusu Kılavuzu’nun Yayımlanmasına Dair Duyuru&lt;/h1&gt;
 &lt;div class=&quot;d-flex align-items-center justify-content-between flex-wrap gap-2 pt-1&quot;&gt;
 &lt;div class=&quot;detail-meta d-flex align-items-center flex-wrap gap-2 mb-0&quot;&gt;
 &lt;span class=&quot;meta-pill&quot;&gt;
@@ -885,7 +815,7 @@
 &lt;/div&gt;
 &lt;!-- Duyuru İçeriği --&gt;
 &lt;div class=&quot;v2-detail-body&quot;&gt;
-&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun’un 23 üncü maddesi kapsamında Bitkisel ve Destek Ürünler Dairesi Başkanlığınca hazırlanan “Kenevirden Elde Edilen Ürünlere Dair Yönetmelik”  31.01.2026 tarihinde yürürlüğe girmiştir.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Söz konusu yönetmeliğe istinaden;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;“Kenevirden Elde Edilen Sağlık ve Destek Ürünleri Kullanım Kılavuzu” yayımlanmıştır.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun’un 23 üncü maddesi kapsamında Bitkisel ve Destek Ürünler Dairesi Başkanlığınca hazırlanan “Kenevirden Elde Edilen Ürünlere Dair Yönetmelik”  31.01.2026 tarihinde yürürlüğe girmiştir.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Söz konusu yönetmeliğe istinaden;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;“Kenevirden Elde Edilen Sağlık ve Destek Ürünleri için Ruhsat Başvurusu Kılavuzu” yayımlanmıştır.&lt;/span&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;!-- Resim Galerisi (SimpleLightbox Slayt Destekli) --&gt;
@@ -911,7 +841,7 @@
 &lt;i class=&quot;fas fa-file-pdf fs-3 flex-shrink-0&quot; style=&quot;color: #dc2626;&quot;&gt;&lt;/i&gt;
 &lt;div&gt;
 &lt;span class=&quot;fw-semibold text-dark d-block fs-14 mb-1&quot;&gt;
-                                        BDU-KLVZ-06_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ KULLANIM KILAVUZU.pdf
+                                        BDU-KLVZ-07_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ İÇİN RUHSAT BAŞVURUSU KILAVUZU.pdf
                                     &lt;/span&gt;
 &lt;span class=&quot;doc-badge-pill&quot; style=&quot;background: #fee2e2; color: #991b1b;&quot;&gt;
                                         PDF
@@ -923,7 +853,7 @@
 &lt;i class=&quot;far fa-calendar-alt me-1 text-secondary opacity-75&quot;&gt;&lt;/i&gt; 11.12.2026
                                                     &lt;/td&gt;
 &lt;td class=&quot;py-3 px-4 text-end&quot;&gt;
-&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ06KENEVRDENELDEEDLENSALIKVEDESTEKRNLERKULLANIMKILAVUZU_d5db150d-20bf-4362-ba61-b811b5e2e72f.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;BDU-KLVZ-06_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ KULLANIM KILAVUZU.pdf - Dokümanı Aç / İndir&quot;&gt;
+&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ07KENEVRDENELDEEDLENSALIKVEDESTEKRNLERNRUHSATBAVURUSUKILAVUZU_3832b351-d6af-4bf0-9851-98622b5795b6.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;BDU-KLVZ-07_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ İÇİN RUHSAT BAŞVURUSU KILAVUZU.pdf - Dokümanı Aç / İndir&quot;&gt;
 &lt;i class=&quot;fas fa-download&quot;&gt;&lt;/i&gt;
 &lt;span&gt;İNDİR (PDF)&lt;/span&gt;
 &lt;/a&gt;
@@ -939,7 +869,7 @@
 &lt;i class=&quot;fas fa-file-pdf fs-3 mt-1 flex-shrink-0&quot; style=&quot;color: #dc2626;&quot;&gt;&lt;/i&gt;
 &lt;div&gt;
 &lt;div class=&quot;doc-title-text mb-1&quot;&gt;
-                            BDU-KLVZ-06_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ KULLANIM KILAVUZU.pdf
+                            BDU-KLVZ-07_KENEVİRDEN ELDE EDİLEN SAĞLIK VE DESTEK ÜRÜNLERİ İÇİN RUHSAT BAŞVURUSU KILAVUZU.pdf
                         &lt;/div&gt;
 &lt;span class=&quot;doc-badge-pill&quot; style=&quot;background: #fee2e2; color: #991b1b;&quot;&gt;
                             PDF
@@ -951,7 +881,7 @@
 &lt;i class=&quot;far fa-calendar-alt me-1 text-secondary opacity-75&quot;&gt;&lt;/i&gt;
                                                     11.12.2026
                                             &lt;/div&gt;
-&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ06KENEVRDENELDEEDLENSALIKVEDESTEKRNLERKULLANIMKILAVUZU_d5db150d-20bf-4362-ba61-b811b5e2e72f.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;İndir&quot;&gt;
+&lt;a class=&quot;doc-action-btn-download&quot; href=&quot;https://titck.gov.tr/storage/Archive/2026/announcement/BDUKLVZ07KENEVRDENELDEEDLENSALIKVEDESTEKRNLERNRUHSATBAVURUSUKILAVUZU_3832b351-d6af-4bf0-9851-98622b5795b6.pdf&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; title=&quot;İndir&quot;&gt;
 &lt;i class=&quot;fas fa-download&quot;&gt;&lt;/i&gt;
 &lt;span&gt;İNDİR (PDF)&lt;/span&gt;
 &lt;/a&gt;
@@ -968,7 +898,7 @@
       <title>Dosya: GMP Sertifikası Verilen Firma Duyuru Listesi 30.11 2026 (1)_15a1dd8b-127a-4a5c-b2c0-914f6251313d.xlsx</title>
       <link>https://titck.gov.tr/storage/Archive/2026/contentFile/GMP Sertifikası Verilen Firma Duyuru Listesi 30.11 2026 (1)_15a1dd8b-127a-4a5c-b2c0-914f6251313d.xlsx</link>
       <guid>https://titck.gov.tr/storage/Archive/2026/contentFile/GMP Sertifikası Verilen Firma Duyuru Listesi 30.11 2026 (1)_15a1dd8b-127a-4a5c-b2c0-914f6251313d.xlsx</guid>
-      <pubDate>Sun, 20 Dec 2026 23:14:39 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 04:43:02 +0000</pubDate>
       <description>Bu duyuru bir dosya bağlantısıdır: &lt;a href='https://titck.gov.tr/storage/Archive/2026/contentFile/GMP Sertifikası Verilen Firma Duyuru Listesi 30.11 2026 (1)_15a1dd8b-127a-4a5c-b2c0-914f6251313d.xlsx'&gt;GMP Sertifikası Verilen Firma Duyuru Listesi 30.11 2026 (1)_15a1dd8b-127a-4a5c-b2c0-914f6251313d.xlsx&lt;/a&gt;</description>
     </item>
   </channel>
